@@ -1,0 +1,23 @@
+deal_id,close_date,channel,segment,arr,sales_cycle_days
+D001,2024-01-15,Paid Search,Mid-Market,48000,42
+D002,2024-01-22,Content,Enterprise,120000,87
+D003,2024-02-03,Paid Social,SMB,18000,21
+D004,2024-02-14,Outbound,Enterprise,95000,104
+D005,2024-02-28,Paid Search,Mid-Market,52000,38
+D006,2024-03-07,Events,Enterprise,145000,62
+D007,2024-03-11,Content,Mid-Market,44000,55
+D008,2024-03-19,Paid Social,SMB,22000,18
+D009,2024-03-25,Paid Search,SMB,16000,25
+D010,2024-04-02,Outbound,Mid-Market,58000,91
+D011,2024-04-09,Content,Enterprise,110000,76
+D012,2024-04-17,Paid Search,Mid-Market,46000,44
+D013,2024-04-23,Paid Social,SMB,20000,22
+D014,2024-05-05,Events,Enterprise,160000,58
+D015,2024-05-12,Paid Search,Mid-Market,50000,36
+D016,2024-05-20,Content,Mid-Market,42000,61
+D017,2024-05-28,Outbound,Enterprise,105000,98
+D018,2024-06-04,Paid Social,SMB,24000,19
+D019,2024-06-11,Paid Search,Enterprise,88000,71
+D020,2024-06-18,Content,Enterprise,130000,83
+D021,2024-06-25,Paid Social,Mid-Market,38000,29
+D022,2024-06-28,Events,Enterprise,175000,54
